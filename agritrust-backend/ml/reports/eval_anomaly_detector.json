@@ -1,0 +1,57 @@
+{
+  "status": "ok",
+  "contamination": 0.02,
+  "marketPriceAnomalies": {
+    "scannedRecords": 21,
+    "anomalyCount": 1,
+    "samples": [
+      {
+        "cropName": "Tomato",
+        "marketName": "Kolar APMC",
+        "priceDate": "2026-11-01",
+        "modalPrice": 20.5
+      }
+    ]
+  },
+  "orderAnomalies": {
+    "scannedRecords": 3,
+    "anomalyCount": 0,
+    "samples": []
+  },
+  "mlPredictionAnomalies": {
+    "scannedRecords": 5,
+    "anomalyCount": 5,
+    "samples": [
+      {
+        "predictionId": "ML-FB06208A9A",
+        "cropName": "Potato",
+        "qualityGrade": "A",
+        "confidence": 59.66
+      },
+      {
+        "predictionId": "ML-E0DD555FD9",
+        "cropName": "Tomato",
+        "qualityGrade": "A",
+        "confidence": 40.17
+      },
+      {
+        "predictionId": "ML-FA103435D7",
+        "cropName": "Tomato",
+        "qualityGrade": "A",
+        "confidence": 40.17
+      },
+      {
+        "predictionId": "ML-267630273D",
+        "cropName": "Tomato",
+        "qualityGrade": "A",
+        "confidence": 40.17
+      },
+      {
+        "predictionId": "ML-B94FB913E7",
+        "cropName": "Tomato",
+        "qualityGrade": "A",
+        "confidence": 40.67
+      }
+    ]
+  }
+}

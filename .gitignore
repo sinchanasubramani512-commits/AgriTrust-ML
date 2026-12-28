@@ -155,3 +155,23 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+# Python environments, bytecode, and test caches
+**/__pycache__/
+*.py[cod]
+**/.venv/
+**/venv/
+**/.pytest_cache/
+.coverage
+
+# Local databases, uploads, and generated deployment metadata
+*.db
+*.db-shm
+*.db-wal
+agritrust-backend/uploads/
+agritrust-backend/abi/deployment.json
+
+# Generated frontend and Hardhat outputs
+**/dist/
+agritrust-contracts/artifacts/
+agritrust-contracts/cache/
